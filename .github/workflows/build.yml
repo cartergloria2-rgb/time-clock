@@ -1,4 +1,3 @@
-"""
 Time Clock - logs clock-in / clock-out times straight into an Excel sheet.
 
 The timesheet (timesheet.xlsx) is created next to the program the first time
